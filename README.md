@@ -22,9 +22,11 @@ Phones and Macs don't need to install anything. They use their web browser.
 
 **A phone:** scan the QR code, then send or save files in the browser.
 
-**No Wi-Fi:** one laptop clicks **Create hotspot** and the other clicks **Receive**. A phone scans two pictures instead. If its page doesn't open, turn off mobile data on the phone and scan again.
+**Several at once:** connect a few phones and laptops, then send to one of them, some of them, or everyone at the same time.
 
-**A laptop without VOHAN:** it can get the app from yours, without internet.
+**No Wi-Fi:** click **Create hotspot**, pick **Phone** or **Laptop**, and follow the one step it shows. A phone scans one picture to join, then a second one to open VOHAN. If the page doesn't open, turn off mobile data on the phone and scan again.
+
+**A laptop without VOHAN:** it can use its browser, or get the app from yours without internet.
 
 You can pause a transfer and continue it later. If the Wi-Fi drops, it carries on from where it stopped. VOHAN also plays your videos and remembers which episode you were on.
 
@@ -36,4 +38,4 @@ You can pause a transfer and continue it later. If the Wi-Fi drops, it carries o
 - Some laptops can't make a hotspot. Everything else still works over normal Wi-Fi.
 - VOHAN collects no data.
 
-© 2026 Chidubem Celestine Chidalu. All rights reserved.
+© 2026 Chidubem Celestine Chidalu. All rights reserved. VOHAN is free to use and share, but not to copy, change or sell: [read the licence](LICENSE).
