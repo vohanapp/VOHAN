@@ -5,22 +5,31 @@
 
 VOHAN sends files, folders and whole shows between laptops and phones that are near each other. There are no cables, no account, and it doesn't use your data.
 
-You don't need internet to update it either. When a laptop you're connected to has a newer version, VOHAN shows an **Update** button and gets it from that laptop. It checks first that the update is a real one.
+You don't need internet to update it either. When a laptop has a newer version, your laptop can get it from there, and a phone can get it from another phone. VOHAN shows an **Update** button. It checks first that the update is a real one.
 
 ## Download
 
-**[Download VOHAN for Windows](../../releases/latest/download/VOHAN-Setup.exe)**
+The latest version is **1.1**. Yours is written at the top of VOHAN's menu on a laptop, and in **Menu** on a phone.
+
+**[Download VOHAN for Windows](../../releases/latest/download/VOHAN-Setup.exe)** (Windows 10 and 11)
 
 1. Open the file. If Windows shows a blue box saying "Windows protected your PC", click **More info**, then **Run anyway**. It shows up because the app is new.
 2. Click **Install VOHAN**, then **Open VOHAN**.
 
-Phones and Macs don't need to install anything. They use their web browser.
+**[Download VOHAN for Android](../../releases/latest/download/VOHAN.apk)** (Android 8 and newer)
+
+1. Open the file. Your phone may ask because it isn't from the Play Store. Tap **Settings**, switch it on, and go back.
+2. Tap **Install**, then **Open**.
+
+iPhones and Macs don't need to install anything. They use their web browser.
 
 ## How it works
 
 **Two laptops:** open VOHAN on both and type the 6-letter code once. After that they connect by themselves.
 
-**A phone:** scan the QR code, then send or save files in the browser.
+**Two phones:** open VOHAN on both and tap the other phone's name. If it isn't there, one taps **Show my code** and the other taps **Scan**.
+
+**A phone and a laptop:** scan the QR code. Without the app, the phone uses its browser.
 
 **Several at once:** connect a few phones and laptops, then send to one of them, some of them, or everyone at the same time.
 
